@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "AnimalCrossing";
+  src: url("./assets/FOT-RodinBokutoh Pro EB.otf") format("opentype");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fff9e5;
+  font-family: "AnimalCrossing", sans-serif;
+  color: #74664B;
+}
+
+.app {
+  width: 100%;
+  max-width: 10000px;
+  margin: 0 auto;
+  padding: 2rem 3rem;
+}
+
+/* ---------- HEADER ---------- */
+
+.hero {
+  text-align: center;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ---------- CARD GRID ---------- */
+
+.villager-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(450px, 1fr));
+  gap: 1.6rem;
+  width: 100%;
+}
+
+/* ---------- CARD ---------- */
+
+.villager-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+
+  background-color: #ffffff;
+  padding: 1.25rem;
+
+  border-radius: 22px;
+  box-shadow: 0 4px 10px rgba(116, 102, 75, 0.12);
+}
+
+/* ---------- IMAGE ---------- */
+
+.villager-image {
+  width: 200px;
+  height: 200px;
+
+  object-fit: contain;
+
+  border-radius: 18px;
+
+
+  padding: 6px;
+
+  flex-shrink: 0;
+}
+
+/* ---------- TEXT ---------- */
+
+.villager-info h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.8rem;
+  color: #74664B;
+}
+
+.villager-info ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.villager-info li {
+  margin-bottom: 0.35rem;
+  line-height: 1.4;
+}
+
+/* ---------- PERSONALITY COLORS ---------- */
+
+.normal {
+  border-left: 12px solid #88c9a1;
+  background-color: #f3fbf5;
+}
+
+.peppy {
+  border-left: 12px solid #8ecfca;
+  background-color: #f1fbfa;
+}
+
+.sisterly {
+  border-left: 12px solid #febdc3;
+  background-color: #fff4f6;
+}
+
+.lazy {
+  border-left: 12px solid #867cc9;
+  background-color: #eefafa;
+}
+
+.smug {
+  border-left: 12px solid #f7d359;
+  background-color: #fffbea;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+
+@media (max-width: 700px) {
+  .villager-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .villager-image {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+  }
+}
